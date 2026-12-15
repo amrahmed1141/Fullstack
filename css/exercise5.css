@@ -1,0 +1,8 @@
+/*.card p{
+   color: blue;
+} */
+
+
+.card>p {
+    color: blueviolet;
+}

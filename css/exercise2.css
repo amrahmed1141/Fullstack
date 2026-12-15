@@ -1,0 +1,25 @@
+h1 {
+    color: blue;
+}
+
+.description {
+    color: grey;
+}
+
+.subtitle {
+    color: green;
+}
+
+#login-btn {
+    background-color: black;
+}
+
+
+* {
+    padding: 0%;
+    margin: auto;
+}
+
+:double-button {
+    color: white;
+}

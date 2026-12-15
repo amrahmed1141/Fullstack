@@ -1,0 +1,12 @@
+/* adjacent slbings 
+
+h2 + p {
+  color: blue; 
+}  
+  */
+
+
+/* general siblings
+h2 ~ p {
+color:red; 
+*/
