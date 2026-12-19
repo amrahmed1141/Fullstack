@@ -1,0 +1,32 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Live Server",
+            "type": "shell",
+            "command": "npx.cmd",
+            "args": [
+                "-y",
+                "live-server",
+                "--port=8080",
+                "--no-browser"
+            ],
+            "isBackground": true,
+            "problemMatcher": {
+                "owner": "live-server",
+                "pattern": {
+                    "regexp": "^$"
+                },
+                "background": {
+                    "activeOnStart": true,
+                    "beginsPattern": "Serving",
+                    "endsPattern": "Ready for changes"
+                }
+            },
+            "presentation": {
+                "reveal": "silent",
+                "panel": "shared"
+            }
+        }
+    ]
+}

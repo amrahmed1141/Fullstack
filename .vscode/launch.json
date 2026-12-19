@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Run Current File (Hot Reload)",
+            "url": "http://localhost:8080/${relativeFile}",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start Live Server"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Run Google Page (Hot Reload)",
+            "url": "http://localhost:8080/google/google.html",
+            "webRoot": "${workspaceFolder}",
+            "preLaunchTask": "Start Live Server"
+        }
+    ]
+}
